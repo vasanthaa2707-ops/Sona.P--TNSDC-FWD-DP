@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Digital portfolio</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sona.p – Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0e1024;
+      --card:#15183a;
+      --accent:#7c5cff;
+      --accent2:#ff6ec7;
+      --text:#f1f2ff;
+      --muted:#b9baf4;
+      --chip:#23264f;
+      --ring:#a992ff;
+      --success:#2dd4bf;
+      --warning:#f59e0b;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background:
+        radial-gradient(900px 450px at 90% -10%, rgba(124,92,255,.25), transparent),
+        radial-gradient(700px 400px at -10% 120%, rgba(255,110,199,.18), transparent),
+        var(--bg);
+      color:var(--text);
+      font-family:Poppins, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      line-height:1.6;
+    }
+    .container{max-width:1100px; margin:24px auto 60px; padding:16px}
+    header{
+      display:grid; grid-template-columns:120px 1fr; gap:20px; align-items:center;
+      background:linear-gradient(135deg, rgba(124,92,255,.18), rgba(255,110,199,.12));
+      border:1px solid rgba(169,146,255,.3);
+      border-radius:20px; padding:18px 20px; box-shadow:0 8px 30px rgba(0,0,0,.35);
+      backdrop-filter: blur(6px);
+    }
+    .avatar{
+      width:110px; height:110px; border-radius:50%; overflow:hidden; position:relative;
+      border:4px solid rgba(169,146,255,.6);
+      box-shadow:0 0 0 6px rgba(124,92,255,.18), 0 14px 36px rgba(124,92,255,.25);
+    }
+    .avatar img{width:100%; height:100%; object-fit:cover}
+    .title h1{margin:0; font:700 28px/1.2 'Playfair Display', serif; letter-spacing:.3px}
+    .subtitle{color:var(--muted); font-weight:500; margin-top:6px}
+
+    /* Tabs */
+    .tabs{display:flex; gap:10px; flex-wrap:wrap; margin:22px 0 10px}
+    .tab{cursor:pointer; padding:10px 14px; border-radius:12px; font-weight:600; font-size:14px;
+      color:var(--text); border:1px solid rgba(124,92,255,.35);
+      background:linear-gradient(180deg, rgba(35,38,79,.9), rgba(21,24,58,.9));
+      box-shadow:inset 0 -2px 0 rgba(255,255,255,.06), 0 10px 24px rgba(0,0,0,.35);
+      transition:.25s ease;
+    }
+    .tab:hover{transform:translateY(-1px); box-shadow:0 12px 26px rgba(124,92,255,.22)}
+    .tab.active{background:linear-gradient(180deg, rgba(124,92,255,.35), rgba(255,110,199,.25));
+      border-color:rgba(169,146,255,.7)}
+
+    /* Panels */
+    .panel{display:none; background:var(--card); border:1px solid rgba(169,146,255,.25);
+      border-radius:16px; padding:18px; box-shadow:0 10px 28px rgba(0,0,0,.4)}
+    .panel.active{display:block; animation:fadeIn .25s ease}
+    @keyframes fadeIn{from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none}}
+
+    h2{font:700 20px 'Playfair Display', serif; margin:6px 0 14px; letter-spacing:.2px}
+    .muted{color:var(--muted)}
+
+    /* Lists and chips */
+    ul{padding-left:18px; margin:6px 0 0}
+    li{margin:8px 0}
+    .chips{display:flex; flex-wrap:wrap; gap:10px}
+    .chip{background:var(--chip); border:1px solid rgba(169,146,255,.25); color:var(--text);
+      padding:8px 12px; border-radius:999px; font-weight:600; font-size:13px}
+
+    .grid{display:grid; grid-template-columns:1fr; gap:14px}
+    @media (min-width:820px){.grid{grid-template-columns:1fr 1fr}}
+
+    .kv{display:grid; grid-template-columns:160px 1fr; gap:8px}
+    .kv .label{color:var(--muted); font-weight:600}
+    .kv .value{font-weight:600}
+
+    footer{margin-top:20px; text-align:center; color:var(--muted); font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar" <img src=<a href="https://ibb.co/Ngp6c1JY"><img src="https://i.ibb.co/20P7G8CK/sona.jpg" alt="sona" border="0"></a><br/><a target='_blank' href='https://imgbb.com/'>image hosting website</a><br/>
+      </div>
+      <div class="title">
+        <h1>Sona.P</h1>
+        <div class="subtitle">BCA Student • Aspirant in Tech & Problem Solving</div>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Portfolio Sections">
+      <button class="tab active" data-tab="about" role="tab" aria-selected="true">About</button>
+      <button class="tab" data-tab="education" role="tab" aria-selected="false">Educational Qualification</button>
+      <button class="tab" data-tab="skills" role="tab" aria-selected="false">Extra Skills</button>
+      <button class="tab" data-tab="activities" role="tab" aria-selected="false">Extra Curricular Activities</button>
+      <button class="tab" data-tab="biodata" role="tab" aria-selected="false">Bio Data</button>
+    </nav>
+
+    <section id="about" class="panel active" role="tabpanel">
+      <h2>About</h2>
+      <p style="font-family:'Great Vibes', cursive; font-size:22px; color:#ffd4f2; margin:.25rem 0 .5rem">
+        Hello! 👋
+      </p>
+      <p>
+        I’m <strong>Sona. P</strong>, a dedicated <strong>2nd-year BCA</strong> student passionate about technology and continuous learning. I love solving problems, exploring new ideas, and growing both academically and personally every day. Ready to take on challenges and make a difference! 🚀
+      </p>
+    </section>
+
+    <section id="education" class="panel" role="tabpanel">
+      <h2>Educational Qualification</h2>
+      <ul>
+        <li>Successfully completed <strong>10th</strong> from <strong>GSS, muthalipalayam</strong> with strong academic performance.</li>
+        <li>Graduated <strong>12th</strong> from <strong>palaniyammal municiple girl Hr. Sec. School</strong>, building a solid foundation for higher studies.</li>
+        <li>Currently pursuing <strong>2nd year BCA</strong> at <strong>Chikkanna Government Arts College, Tirupur</strong>, sharpening skills in computer applications and IT.</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="panel" role="tabpanel">
+      <h2>Extra Skills</h2>
+      <div class="chips">
+        <span class="chip">Communication Skills</span>
+        <span class="chip">Teamwork</span>
+        <span class="chip">Time Management</span>
+        <span class="chip">Problem Solving</span>
+        <span class="chip">Leadership</span>
+        <span class="chip">Adaptability</span>
+      </div>
+    </section>
+
+    <section id="activities" class="panel" role="tabpanel">
+      <h2>Extra Curricular Activities</h2>
+      <ul>
+        <li>Cooking</li>
+      </ul>
+    </section>
+
+    <section id="biodata" class="panel" role="tabpanel">
+      <h2>Bio Data</h2>
+      <div class="grid">
+        <div class="kv"><div class="label">Name</div><div class="value">Sona. P</div></div>
+        <div class="kv"><div class="label">Date of Birth</div><div class="value">8th september 2006</div></div>
+        <div class="kv"><div class="label">Address</div><div class="value">91,TKS nagar, thottipalayam manur(po), Tirupur - 641602</div></div>
+        <div class="kv"><div class="label">Contact Number</div><div class="value">8489799235</div></div>
+        <div class="kv"><div class="label">Email</div><div class="value">vasanthaa2707@gmail.com</div></div>
+        <div class="kv"><div class="label">Father's Name</div><div class="value">Parthiban. A</div></div>
+        <div class="kv"><div class="label">Mother's Name</div><div class="value">Vasanthi. P</div></div>
+        <div class="kv" style="grid-column:1/-1">
+          <div class="label">Objective</div>
+          <div class="value muted">To secure a challenging position in a reputable organization where I can utilize my skills and knowledge to contribute to the growth and success of the company.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Sona.P • Designed with care
+    </footer>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const panels = document.querySelectorAll('.panel');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const id = tab.getAttribute('data-tab');
+        tabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        panels.forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        document.getElementById(id).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
